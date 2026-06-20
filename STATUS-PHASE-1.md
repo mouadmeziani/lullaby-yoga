@@ -2,6 +2,25 @@
 
 _Last updated: 2026-06-20 · Branch: `refactor/phase-1-content` (not pushed)_
 
+> ## ✅ ALL PHASES (0–5) COMPLETE THIS SESSION
+> The full refactor is done and **`next build` passes** (11 static routes, no
+> type/lint errors). Highlights:
+> - **Phase 2 — Images:** 21 photos optimized (resize + compress; `next/image`
+>   serves WebP/AVIF at runtime, no new deps) into `public/images/{hero,about,
+>   studio,classes,massage,rental,gallery}/`. Old placeholder images removed.
+> - **Phase 3 — Components:** every component now reads from `content/` (no
+>   hardcoded copy/paths). New **`/massagen`** and **`/raum-mieten`** pages,
+>   a homepage **Massage teaser**, and content-driven nav/footer with the new links.
+> - **Phase 4 — Legal:** `datenschutz` & `impressum` render from `content/legal`
+>   via a reusable `LegalArticle`; new **`/agb`** page (draft, `noindex`, with a
+>   visible "Entwurf" notice).
+> - **Phase 5 — QA:** `tsc` clean, `next build` green, all image paths verified
+>   on disk, legal/draft pages set to `noindex`.
+>
+> **Nothing was pushed** — review on the branch, then `git push -u origin
+> refactor/phase-1-content` and open a PR when happy. The **open items below
+> (bio, AGB text, massage title, legal review) still stand** — they need Jasmina.
+
 This is the running handoff doc. It records what's done, what's still missing
 (especially content only Jasmina can supply), and the plan for the remaining phases.
 
@@ -83,7 +102,7 @@ content/
 
 ---
 
-## ⏭️ Remaining phases
+## ⏭️ Phase plan (all now ✅ complete — kept for reference)
 
 | Phase | Scope | Risk | Notes |
 |---|---|---|---|
