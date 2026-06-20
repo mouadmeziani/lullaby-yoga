@@ -1,12 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-
-const perks = [
-  { label: "Echtzeit-Verfügbarkeit", icon: "🕊" },
-  { label: "Sichere Online-Zahlung", icon: "✦" },
-  { label: "Flexible Stornierung", icon: "✿" },
-];
+import { bookingCTAContent as c } from "@/content/sections/bookingCTA";
 
 export default function BookingCTA() {
   return (
@@ -23,28 +18,28 @@ export default function BookingCTA() {
           transition={{ duration: 0.8 }}
         >
           <p className="font-inter text-xs tracking-[0.3em] text-charcoal/60 uppercase mb-4">
-            Online buchen
+            {c.eyebrow}
           </p>
           <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal mb-4">
-            Bereit für deine <span className="italic">Praxis?</span>
+            {c.title}
           </h2>
           <p className="font-inter text-charcoal/70 mb-10 text-base max-w-xl mx-auto">
-            Buche deine Klasse ganz einfach online über Eversports — alle
-            Termine, Preise und Pakete auf einen Blick.
+            {c.body}
           </p>
 
           <a
-            href="https://www.eversports.de/s/lullaby"
-            target="_blank"
-            rel="noopener noreferrer"
+            href={c.cta.href}
+            {...(c.cta.external
+              ? { target: "_blank", rel: "noopener noreferrer" }
+              : {})}
             className="inline-flex items-center gap-2 bg-charcoal text-cream font-inter text-sm font-medium px-10 py-4 rounded-full hover:bg-charcoal/80 transition-colors duration-300 tracking-wide"
           >
-            Zur Buchung bei Eversports
+            {c.cta.label}
             <span aria-hidden>↗</span>
           </a>
 
           <ul className="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-3">
-            {perks.map((p) => (
+            {c.perks.map((p) => (
               <li
                 key={p.label}
                 className="font-inter text-xs text-charcoal/70 flex items-center gap-2"
@@ -55,9 +50,9 @@ export default function BookingCTA() {
             ))}
           </ul>
 
-          <p className="mt-8 font-inter text-xs text-charcoal/50">
-            ★ 5.0 — Bewertet auf Eversports
-          </p>
+          {c.rating && (
+            <p className="mt-8 font-inter text-xs text-charcoal/50">{c.rating}</p>
+          )}
         </motion.div>
       </div>
     </section>

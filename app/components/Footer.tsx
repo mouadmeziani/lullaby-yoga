@@ -1,5 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
+import { navigation as nav } from "@/content/navigation";
+import { contactContent } from "@/content/sections/contact";
+
+const instagram = contactContent.details.find((d) => d.label === "Instagram");
+const maps = contactContent.details.find((d) => d.label === "Studio");
 
 export default function Footer() {
   return (
@@ -12,17 +17,7 @@ export default function Footer() {
               Navigation
             </h4>
             <ul className="space-y-3">
-              {[
-                { href: "/", label: "Home" },
-                { href: "#classes", label: "Klassen" },
-                { href: "#gallery", label: "Galerie" },
-                { href: "#contact", label: "Kontakt" },
-                {
-                  href: "https://www.eversports.de/s/lullaby",
-                  label: "Buchen",
-                  external: true,
-                },
-              ].map((link) => (
+              {nav.footer.navigation.map((link) => (
                 <li key={link.label}>
                   {link.external ? (
                     <a
@@ -56,22 +51,26 @@ export default function Footer() {
                 Fürstenwall 179<br />
                 40215 Düsseldorf
               </p>
-              <a
-                href="https://www.instagram.com/lullaby_duesseldorf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-inter text-sm text-cream/60 hover:text-cream transition-colors block"
-              >
-                @lullaby_duesseldorf
-              </a>
-              <a
-                href="https://maps.app.goo.gl/vXTqEhqDdbwguDUK6"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-inter text-sm text-cream/60 hover:text-cream transition-colors block"
-              >
-                Auf Google Maps →
-              </a>
+              {instagram?.href && (
+                <a
+                  href={instagram.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-inter text-sm text-cream/60 hover:text-cream transition-colors block"
+                >
+                  {instagram.value}
+                </a>
+              )}
+              {maps?.href && (
+                <a
+                  href={maps.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-inter text-sm text-cream/60 hover:text-cream transition-colors block"
+                >
+                  Auf Google Maps →
+                </a>
+              )}
             </address>
           </div>
 
@@ -81,22 +80,16 @@ export default function Footer() {
               Rechtliches
             </h4>
             <ul className="space-y-3">
-              <li>
-                <Link
-                  href="/impressum"
-                  className="font-inter text-sm text-cream/60 hover:text-cream transition-colors"
-                >
-                  Impressum
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/datenschutz"
-                  className="font-inter text-sm text-cream/60 hover:text-cream transition-colors"
-                >
-                  Datenschutzerklärung
-                </Link>
-              </li>
+              {nav.footer.legal.map((link) => (
+                <li key={link.label}>
+                  <Link
+                    href={link.href}
+                    className="font-inter text-sm text-cream/60 hover:text-cream transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

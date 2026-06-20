@@ -3,6 +3,7 @@
 import { useForm } from "react-hook-form";
 import { motion } from "framer-motion";
 import { useState } from "react";
+import { contactContent as c } from "@/content/sections/contact";
 
 type FormData = {
   name: string;
@@ -23,7 +24,7 @@ export default function Contact() {
     const body = encodeURIComponent(
       `Name: ${data.name}\nE-Mail: ${data.email}\n\n${data.message}`
     );
-    window.location.href = `mailto:jasminahubijar@rocketmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:${c.form.recipient}?subject=${subject}&body=${body}`;
     setSubmitted(true);
   };
 
@@ -38,10 +39,10 @@ export default function Contact() {
           className="text-center mb-16"
         >
           <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
-            Kontakt
+            {c.eyebrow}
           </p>
           <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal">
-            Sag <span className="italic">Hallo</span>
+            <span className="italic">{c.title}</span>
           </h2>
         </motion.div>
 
@@ -56,96 +57,45 @@ export default function Contact() {
           >
             <div>
               <h3 className="font-cormorant text-2xl text-charcoal mb-6">
-                Komm vorbei
+                {c.infoTitle}
               </h3>
               <div className="space-y-5">
-                <div className="flex items-start gap-4">
-                  <span className="text-xl mt-0.5">📍</span>
-                  <div>
-                    <p className="font-inter text-sm font-medium text-charcoal mb-0.5">
-                      Studio
-                    </p>
-                    <a
-                      href="https://maps.app.goo.gl/vXTqEhqDdbwguDUK6"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-inter text-sm text-charcoal/60 hover:text-terracotta transition-colors"
-                    >
-                      Fürstenwall 179<br />40215 Düsseldorf
-                    </a>
+                {c.details.map((d) => (
+                  <div key={d.label} className="flex items-start gap-4">
+                    <span className="text-xl mt-0.5" aria-hidden>
+                      {d.icon}
+                    </span>
+                    <div>
+                      <p className="font-inter text-sm font-medium text-charcoal mb-0.5">
+                        {d.label}
+                      </p>
+                      {d.href ? (
+                        <a
+                          href={d.href}
+                          {...(d.external
+                            ? { target: "_blank", rel: "noopener noreferrer" }
+                            : {})}
+                          className="font-inter text-sm text-charcoal/60 hover:text-terracotta transition-colors break-words"
+                        >
+                          {d.value}
+                        </a>
+                      ) : (
+                        <p className="font-inter text-sm text-charcoal/60">{d.value}</p>
+                      )}
+                    </div>
                   </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <span className="text-xl mt-0.5">📸</span>
-                  <div>
-                    <p className="font-inter text-sm font-medium text-charcoal mb-0.5">
-                      Instagram
-                    </p>
-                    <a
-                      href="https://www.instagram.com/lullaby_duesseldorf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-inter text-sm text-charcoal/60 hover:text-terracotta transition-colors"
-                    >
-                      @lullaby_duesseldorf
-                    </a>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <span className="text-xl mt-0.5">✉️</span>
-                  <div>
-                    <p className="font-inter text-sm font-medium text-charcoal mb-0.5">
-                      E-Mail
-                    </p>
-                    <a
-                      href="mailto:jasminahubijar@rocketmail.com"
-                      className="font-inter text-sm text-charcoal/60 hover:text-terracotta transition-colors break-all"
-                    >
-                      jasminahubijar@rocketmail.com
-                    </a>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <span className="text-xl mt-0.5">📞</span>
-                  <div>
-                    <p className="font-inter text-sm font-medium text-charcoal mb-0.5">
-                      Telefon
-                    </p>
-                    <a
-                      href="tel:+4915202650223"
-                      className="font-inter text-sm text-charcoal/60 hover:text-terracotta transition-colors"
-                    >
-                      +49 1520 2650223
-                    </a>
-                  </div>
-                </div>
-                <div className="flex items-start gap-4">
-                  <span className="text-xl mt-0.5">🌐</span>
-                  <div>
-                    <p className="font-inter text-sm font-medium text-charcoal mb-0.5">
-                      Online buchen
-                    </p>
-                    <a
-                      href="https://www.eversports.de/s/lullaby"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="font-inter text-sm text-charcoal/60 hover:text-terracotta transition-colors"
-                    >
-                      eversports.de/s/lullaby
-                    </a>
-                  </div>
-                </div>
+                ))}
               </div>
             </div>
 
-            <div className="pt-4">
-              <div className="inline-flex items-center gap-2 bg-white rounded-xl px-5 py-3 shadow-sm">
-                <span className="text-brand text-lg">★</span>
-                <span className="font-inter text-sm text-charcoal">
-                  5.0 auf Eversports
-                </span>
+            {c.rating && (
+              <div className="pt-4">
+                <div className="inline-flex items-center gap-2 bg-white rounded-xl px-5 py-3 shadow-sm">
+                  <span className="text-brand text-lg">★</span>
+                  <span className="font-inter text-sm text-charcoal">{c.rating}</span>
+                </div>
               </div>
-            </div>
+            )}
           </motion.div>
 
           {/* Form */}
@@ -158,11 +108,9 @@ export default function Contact() {
             {submitted ? (
               <div className="bg-white rounded-2xl p-10 text-center">
                 <p className="font-cormorant text-3xl text-charcoal mb-3">
-                  Danke schön ✦
+                  {c.thankYou.title}
                 </p>
-                <p className="font-inter text-sm text-charcoal/60">
-                  Deine Nachricht wurde geöffnet. Jasmina meldet sich bald bei dir!
-                </p>
+                <p className="font-inter text-sm text-charcoal/60">{c.thankYou.body}</p>
               </div>
             ) : (
               <form
@@ -171,13 +119,13 @@ export default function Contact() {
               >
                 <div>
                   <label className="font-inter text-xs tracking-wider text-charcoal/60 uppercase block mb-2">
-                    Name
+                    {c.form.nameLabel}
                   </label>
                   <input
-                    {...register("name", { required: "Bitte gib deinen Namen ein" })}
+                    {...register("name", { required: c.form.nameError })}
                     type="text"
                     className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus:border-sage transition-colors"
-                    placeholder="Dein Name"
+                    placeholder={c.form.namePlaceholder}
                   />
                   {errors.name && (
                     <p className="font-inter text-xs text-terracotta mt-1">
@@ -187,19 +135,19 @@ export default function Contact() {
                 </div>
                 <div>
                   <label className="font-inter text-xs tracking-wider text-charcoal/60 uppercase block mb-2">
-                    E-Mail
+                    {c.form.emailLabel}
                   </label>
                   <input
                     {...register("email", {
-                      required: "Bitte gib deine E-Mail-Adresse ein",
+                      required: c.form.emailRequiredError,
                       pattern: {
                         value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
-                        message: "Ungültige E-Mail-Adresse",
+                        message: c.form.emailInvalidError,
                       },
                     })}
                     type="email"
                     className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus:border-sage transition-colors"
-                    placeholder="deine@email.de"
+                    placeholder={c.form.emailPlaceholder}
                   />
                   {errors.email && (
                     <p className="font-inter text-xs text-terracotta mt-1">
@@ -209,13 +157,13 @@ export default function Contact() {
                 </div>
                 <div>
                   <label className="font-inter text-xs tracking-wider text-charcoal/60 uppercase block mb-2">
-                    Nachricht
+                    {c.form.messageLabel}
                   </label>
                   <textarea
-                    {...register("message", { required: "Bitte schreib eine Nachricht" })}
+                    {...register("message", { required: c.form.messageError })}
                     rows={5}
                     className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus:border-sage transition-colors resize-none"
-                    placeholder="Deine Nachricht…"
+                    placeholder={c.form.messagePlaceholder}
                   />
                   {errors.message && (
                     <p className="font-inter text-xs text-terracotta mt-1">
@@ -227,10 +175,10 @@ export default function Contact() {
                   type="submit"
                   className="w-full bg-charcoal text-cream font-inter text-sm font-medium py-4 rounded-full hover:bg-charcoal/80 transition-colors duration-300 tracking-wide"
                 >
-                  Senden →
+                  {c.form.submitLabel}
                 </button>
                 <p className="font-inter text-xs text-charcoal/40 text-center">
-                  Deine Daten werden ausschließlich zur Beantwortung deiner Anfrage verwendet.{" "}
+                  {c.form.privacyNote}{" "}
                   <a href="/datenschutz" className="underline hover:text-charcoal/60">
                     Datenschutzerklärung
                   </a>
