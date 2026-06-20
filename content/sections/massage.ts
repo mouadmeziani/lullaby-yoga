@@ -11,6 +11,11 @@ import type { MassageContent } from "@/content/types";
 export const massageContent: MassageContent = {
   eyebrow: "Körperarbeit",
   title: "Die Kunst der Berührung", // TODO: confirm final title with Jasmina (doc: "TITEL fehlt").
+  image: {
+    src: "/images/massage/koerperarbeit.jpg",
+    alt: "Achtsame Körperarbeit und Berührung bei LULLABY in Düsseldorf",
+    title: "Körperarbeit & Massage · LULLABY Düsseldorf",
+  },
   intro: [
     "Berührung ist so viel mehr als eine bloße Empfindung; sie birgt das Potenzial, tiefe, oft ungestillte Bedürfnisse in uns zu berühren. Sie ist eine Sprache, die sich nicht in Worte übersetzen lässt. Ein Körper spürt in jedem Moment, ob die Hand, die ihn berührt, etwas von ihm will oder etwas von ihm fordert, ob eine Berührung Sicherheit trägt oder Erwartung.",
     "Der Körper reagiert nicht auf Technik, sondern auf Beziehung, auf Nähe, auf Präsenz, auf die stille Frage: bin ich hier sicher.",
@@ -37,7 +42,7 @@ export const massageContent: MassageContent = {
         external: true,
       },
       image: {
-        src: "/images/studio-pose.jpg", // Phase 2: lullathai.jpg / TY.JPG
+        src: "/images/massage/healing-waves-thai-yoga.jpg",
         alt: "Healing Waves — Thai Yoga Körperarbeit auf dem Boden im LULLABY Düsseldorf",
         title: "Healing Waves · Thai Yoga in Düsseldorf",
       },
@@ -60,7 +65,7 @@ export const massageContent: MassageContent = {
         external: true,
       },
       image: {
-        src: "/images/hands-nature.jpg", // Phase 2: lullatouch.jpg / hände webseite.jpg
+        src: "/images/massage/soul-touch-oelmassage.jpg",
         alt: "Soul Touch — intuitive Ölmassage mit ätherischen Ölen im LULLABY Düsseldorf",
         title: "Soul Touch · Intuitive Massage in Düsseldorf",
       },
@@ -82,7 +87,7 @@ export const massageContent: MassageContent = {
         external: true,
       },
       image: {
-        src: "/images/hands-moody.jpg", // Phase 2: dedicated back/oil massage photo
+        src: "/images/massage/river-flows-rueckenmassage.jpg",
         alt: "River Flows In You — Rücken-, Schulter- und Nackenmassage im LULLABY Düsseldorf",
         title: "River Flows In You · Rückenmassage in Düsseldorf",
       },
@@ -98,12 +103,11 @@ export const massageContent: MassageContent = {
       ],
       prices: [{ duration: "120 Min.", price: "280,- €" }],
       cta: {
-        // Anfrage rather than direct booking — resolved to the contact email in Phase 3.
         label: "Termin anfragen",
-        href: "#contact",
+        href: "/#contact",
       },
       image: {
-        src: "/images/adjustment.jpg", // Phase 2: trauma.jpg / Trauma.jpeg
+        src: "/images/massage/sensitiv-touch.jpg",
         alt: "Sensitiv Touch — traumasensible Thai-Yoga-Begegnung im LULLABY Düsseldorf",
         title: "Sensitiv Touch · traumasensible Begegnung in Düsseldorf",
       },

@@ -13,7 +13,7 @@ export interface CTA {
 
 /** An image asset reference plus its accessibility / SEO text. */
 export interface ImageRef {
-  /** Public path, e.g. "/images/hero/hero.jpg". */
+  /** Public path, e.g. "/images/hero/studio-raum.jpg". */
   src: string;
   /** Required German alt text (keyword-aware per SEO brief). */
   alt: string;
@@ -110,6 +110,8 @@ export interface MassageService {
 export interface MassageContent {
   eyebrow: string;
   title: string;
+  /** Lead image for the /massagen page header. */
+  image: ImageRef;
   intro: string[];
   services: MassageService[];
   /** Wellness disclaimer (verbatim, legally relevant) shown small at the bottom. */
@@ -129,6 +131,8 @@ export interface RentalContent {
   closing: string;
   cta: CTA;
   image: ImageRef;
+  /** Secondary image showing the equipment/Ausstattung. */
+  equipmentImage?: ImageRef;
 }
 
 export interface BookingCTAContent {
