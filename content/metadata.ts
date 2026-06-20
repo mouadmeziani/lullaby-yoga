@@ -29,8 +29,7 @@ export const siteMetadata: SiteMetadata = {
   locale: "de_DE",
   url: "https://lullaby-duesseldorf.de",
   ogImage: {
-    // Phase 2 will replace with an optimized new hero export.
-    src: "/images/hero.jpg",
+    src: "/images/hero/og.jpg",
     alt: "LULLABY · Yoga & Körperarbeit Studio in Düsseldorf",
     title: "LULLABY Yoga & Körperarbeit Düsseldorf",
   },

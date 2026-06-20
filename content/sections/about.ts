@@ -18,9 +18,8 @@ export const aboutContent: AboutContent = {
     href: "#classes",
   },
   image: {
-    // Phase 2: replace with optimized export (candidate: Ich.jpeg portrait or lullaraum room).
-    src: "/images/hands-nature.jpg",
-    alt: "Warme, wohnliche Atmosphäre im LULLABY Raum in Düsseldorf",
-    title: "Über LULLABY · Raum für Regulation und Ruhe",
+    src: "/images/about/jasmina-hubijar.jpg",
+    alt: "Jasmina Hubijar, Gründerin von LULLABY, in achtsamer Haltung im Studio Düsseldorf",
+    title: "Jasmina Hubijar · LULLABY Düsseldorf",
   },
 };

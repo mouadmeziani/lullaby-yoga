@@ -34,7 +34,7 @@ export const classesContent: ClassesContent = {
         },
       ],
       image: {
-        src: "/images/hero.jpg",
+        src: "/images/classes/yin-yoga-beruehrung.jpg",
         alt: "Yin Yoga mit achtsamer Berührung im LULLABY Studio Düsseldorf",
         title: "Yin Yoga mit achtsamer Berührung in Düsseldorf",
       },
@@ -54,12 +54,11 @@ export const classesContent: ClassesContent = {
       note:
         "Diese Praxis kann eine wertvolle Unterstützung im Umgang mit Stress und innerer Anspannung sein, ersetzt jedoch keine psychotherapeutische oder medizinische Behandlung.",
       ctas: [
-        // mailto targets are resolved against contact.recipient in the component layer (Phase 3).
-        { label: "Einzelsetting anfragen", href: "#contact" },
-        { label: "Gruppenklasse anfragen", href: "#contact" },
+        { label: "Einzelsetting anfragen", href: "/#contact" },
+        { label: "Gruppenklasse anfragen", href: "/#contact" },
       ],
       image: {
-        src: "/images/hands-moody.jpg",
+        src: "/images/classes/traumasensibles-yoga.jpg",
         alt: "Traumasensibles Yoga in kleiner, sicherer Gruppe im LULLABY Düsseldorf",
         title: "Traumasensibles Yoga in Düsseldorf",
       },
@@ -84,7 +83,7 @@ export const classesContent: ClassesContent = {
         },
       ],
       image: {
-        src: "/images/studio-pose.jpg",
+        src: "/images/classes/endentspannung.jpg",
         alt: "Endentspannung für ein feines Nervensystem im LULLABY Düsseldorf",
         title: "Endentspannung · 45 Minuten in Düsseldorf",
       },

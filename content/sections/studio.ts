@@ -25,9 +25,8 @@ export const studioContent: StudioContent = {
     },
   ],
   image: {
-    // Phase 2: replace with optimized studio export (candidate: lullaraum.JPG).
-    src: "/images/studio-interior.jpg",
-    alt: "Wohnlicher Innenraum des LULLABY Studios in der Düsseldorfer Friedrichstadt",
+    src: "/images/studio/savasana-studio.jpg",
+    alt: "Savasana und tiefe Ruhe im LULLABY Studio in der Düsseldorfer Friedrichstadt",
     title: "LULLABY Studio · Friedrichstadt Düsseldorf",
   },
 };

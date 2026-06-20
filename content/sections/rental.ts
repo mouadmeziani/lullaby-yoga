@@ -28,10 +28,15 @@ export const rentalContent: RentalContent = {
   ],
   closing:
     "Wenn du einen Raum mit Wärme, Charakter und einer entspannten Wohlfühlatmosphäre suchst, freuen wir uns darauf, dein Projekt willkommen zu heißen. Für Anfragen und Verfügbarkeiten kontaktiere uns gerne.",
-  cta: { label: "Raum anfragen", href: "#contact" },
+  cta: { label: "Raum anfragen", href: "/#contact" },
   image: {
-    src: "/images/studio-interior.jpg", // Phase 2: lullaraum.JPG
+    src: "/images/rental/raum-mieten.jpg",
     alt: "Mietbarer Raum mit Wohnzimmer-Atmosphäre im LULLABY Düsseldorf Friedrichstadt",
     title: "Raum mieten in Düsseldorf · LULLABY",
+  },
+  equipmentImage: {
+    src: "/images/rental/ausstattung.jpg",
+    alt: "Ausstattung des LULLABY Raums: Yogamatten, Bolster, Kissen und Decken",
+    title: "Ausstattung · Raum mieten bei LULLABY",
   },
 };

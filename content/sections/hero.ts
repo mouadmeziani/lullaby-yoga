@@ -15,8 +15,7 @@ export const heroContent: HeroContent = {
     { label: "Mehr erfahren", href: "#about" },
   ],
   image: {
-    // Phase 2: replace with optimized landscape export (candidate: lullaraum / lullathai).
-    src: "/images/hero.jpg",
+    src: "/images/hero/studio-raum.jpg",
     alt: "Ruhiger Yoga- und Körperarbeit-Raum im LULLABY Studio Düsseldorf",
     title: "LULLABY · Yoga & Körperarbeit in Düsseldorf",
   },

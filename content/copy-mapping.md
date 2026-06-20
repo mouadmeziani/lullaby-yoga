@@ -1,5 +1,12 @@
 # Copy & Photo Mapping — LULLABY
 
+> **Update 2026-06-20 — Phases 2–5 complete.** All content is wired into the
+> components; photos are optimized into `public/images/<group>/` and referenced
+> from `content/`. New pages `/massagen`, `/raum-mieten`, `/agb` are live in the
+> build. `next build` passes (11 static routes). The tables below reflect the
+> original plan; everything marked ⏳ "wire" is now done.
+
+
 Single source of truth for: which copy feeds which component, and which photo
 each section should use. Status legend: ✅ done · 🔄 in progress · ⏳ pending.
 
