@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import CookieBanner from "./components/CookieBanner";
+import { siteMetadata as site } from "@/content/metadata";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -20,48 +21,34 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://lullaby-duesseldorf.de"),
+  metadataBase: new URL(site.url),
   title: {
-    default: "LULLABY · Yoga Studio Düsseldorf",
-    template: "%s · LULLABY",
+    default: site.titleDefault,
+    template: site.titleTemplate,
   },
-  description:
-    "Boutique Yoga Studio im Herzen von Düsseldorf. Vinyasa, Yin Yoga, Klangarbeit und 1:1 Sessions mit Jasmina Hubijar.",
-  keywords: [
-    "Yoga Düsseldorf",
-    "Yoga Studio Düsseldorf",
-    "Vinyasa Düsseldorf",
-    "Yin Yoga",
-    "Klangschalen",
-    "Klangarbeit",
-    "Jasmina Hubijar",
-    "LULLABY",
-    "Yogalehrerin Düsseldorf",
-    "Fürstenwall",
-  ],
+  description: site.description,
+  keywords: site.keywords,
   authors: [{ name: "Jasmina Hubijar" }],
   openGraph: {
-    title: "LULLABY · Yoga Studio Düsseldorf",
-    description:
-      "Boutique Yoga Studio im Herzen von Düsseldorf. Vinyasa, Yin Yoga, Klangarbeit.",
-    locale: "de_DE",
+    title: site.titleDefault,
+    description: site.description,
+    locale: site.locale,
     type: "website",
-    siteName: "LULLABY",
+    siteName: site.siteName,
     images: [
       {
-        url: "/images/hero.jpg",
+        url: site.ogImage.src,
         width: 1200,
         height: 630,
-        alt: "LULLABY Yoga Studio Düsseldorf",
+        alt: site.ogImage.alt,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "LULLABY · Yoga Studio Düsseldorf",
-    description:
-      "Boutique Yoga Studio im Herzen von Düsseldorf. Vinyasa, Yin Yoga, Klangarbeit.",
-    images: ["/images/hero.jpg"],
+    title: site.titleDefault,
+    description: site.description,
+    images: [site.ogImage.src],
   },
   robots: {
     index: true,

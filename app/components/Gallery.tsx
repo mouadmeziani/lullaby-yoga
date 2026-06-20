@@ -5,18 +5,9 @@ import { useState, useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
+import { galleryContent as c } from "@/content/sections/gallery";
 
-type Photo = { src: string; alt: string; tall?: boolean };
-
-const photos: Photo[] = [
-  { src: "/images/hero.jpg", alt: "Savasana mit Klangschale", tall: true },
-  { src: "/images/hands-nature.jpg", alt: "Verbundene Hände in der Natur" },
-  { src: "/images/mudra-orange.jpg", alt: "Mudra Hände vor Terrakotta Wand", tall: true },
-  { src: "/images/hands-moody.jpg", alt: "Hände in der Natur, atmosphärisch" },
-  { src: "/images/studio-pose.jpg", alt: "Yoga Pose im Studio", tall: true },
-  { src: "/images/adjustment.jpg", alt: "Hands-on Adjustment im Unterricht" },
-  { src: "/images/studio-interior.jpg", alt: "LULLABY Studio Innenraum" },
-];
+type Photo = (typeof c.images)[number];
 
 const COLUMN_COUNT = 3;
 
@@ -25,6 +16,8 @@ export default function Gallery() {
   const [index, setIndex] = useState(0);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-80px" });
+
+  const photos = c.images;
 
   // Distribute photos round-robin into columns to maintain visual balance
   const columns: Array<Array<{ photo: Photo; originalIndex: number }>> = Array.from(
@@ -51,10 +44,10 @@ export default function Gallery() {
           className="text-center mb-16"
         >
           <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
-            Galerie
+            {c.eyebrow}
           </p>
           <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal">
-            <span className="italic">Einblicke</span>
+            <span className="italic">{c.title}</span>
           </h2>
         </motion.div>
 
