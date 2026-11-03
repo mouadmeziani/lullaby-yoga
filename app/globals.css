@@ -56,3 +56,21 @@ section[id] {
     scroll-behavior: auto !important;
   }
 }
+
+
+/* ── Pre-hydration safety net ───────────────────────────────────────────────
+   Framer Motion serialises each animated section's `initial` state into the
+   server HTML, so they all arrive as opacity:0 and the page renders blank until
+   React hydrates. First (uncached) load therefore shows nothing; a refresh
+   looks fine because the JS is already cached.
+
+   More importantly, if the JavaScript is slow, blocked or throws during
+   hydration, the visitor sees an empty page instead of plain content.
+
+   Until <html> gains `.hydrated` (see HydrationFlag), force those inline
+   opacity:0 styles visible. Once hydration lands the class appears, this rule
+   stops matching, and the animations run exactly as designed. */
+html:not(.hydrated) [style*="opacity:0"] {
+  opacity: 1 !important;
+  transform: none !important;
+}

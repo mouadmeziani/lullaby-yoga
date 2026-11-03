@@ -38,7 +38,7 @@ export default function Contact() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
+          <p className="font-inter text-xs tracking-[0.3em] text-moss uppercase mb-4">
             {c.eyebrow}
           </p>
           <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal">
@@ -75,12 +75,12 @@ export default function Contact() {
                           {...(d.external
                             ? { target: "_blank", rel: "noopener noreferrer" }
                             : {})}
-                          className="font-inter text-sm text-charcoal/60 hover:text-terracotta transition-colors break-words"
+                          className="font-inter text-sm text-charcoal/70 hover:text-clay transition-colors break-words"
                         >
                           {d.value}
                         </a>
                       ) : (
-                        <p className="font-inter text-sm text-charcoal/60">{d.value}</p>
+                        <p className="font-inter text-sm text-charcoal/70">{d.value}</p>
                       )}
                     </div>
                   </div>
@@ -110,7 +110,7 @@ export default function Contact() {
                 <p className="font-cormorant text-3xl text-charcoal mb-3">
                   {c.thankYou.title}
                 </p>
-                <p className="font-inter text-sm text-charcoal/60">{c.thankYou.body}</p>
+                <p className="font-inter text-sm text-charcoal/70">{c.thankYou.body}</p>
               </div>
             ) : (
               <form
@@ -118,23 +118,23 @@ export default function Contact() {
                 className="bg-white rounded-2xl p-8 md:p-10 shadow-sm space-y-6"
               >
                 <div>
-                  <label className="font-inter text-xs tracking-wider text-charcoal/60 uppercase block mb-2">
+                  <label className="font-inter text-xs tracking-wider text-charcoal/70 uppercase block mb-2">
                     {c.form.nameLabel}
                   </label>
                   <input
                     {...register("name", { required: c.form.nameError })}
                     type="text"
-                    className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus:border-sage transition-colors"
+                    className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-cream focus:border-moss transition-colors"
                     placeholder={c.form.namePlaceholder}
                   />
                   {errors.name && (
-                    <p className="font-inter text-xs text-terracotta mt-1">
+                    <p className="font-inter text-xs text-clay mt-1">
                       {errors.name.message}
                     </p>
                   )}
                 </div>
                 <div>
-                  <label className="font-inter text-xs tracking-wider text-charcoal/60 uppercase block mb-2">
+                  <label className="font-inter text-xs tracking-wider text-charcoal/70 uppercase block mb-2">
                     {c.form.emailLabel}
                   </label>
                   <input
@@ -146,27 +146,27 @@ export default function Contact() {
                       },
                     })}
                     type="email"
-                    className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus:border-sage transition-colors"
+                    className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-cream focus:border-moss transition-colors"
                     placeholder={c.form.emailPlaceholder}
                   />
                   {errors.email && (
-                    <p className="font-inter text-xs text-terracotta mt-1">
+                    <p className="font-inter text-xs text-clay mt-1">
                       {errors.email.message}
                     </p>
                   )}
                 </div>
                 <div>
-                  <label className="font-inter text-xs tracking-wider text-charcoal/60 uppercase block mb-2">
+                  <label className="font-inter text-xs tracking-wider text-charcoal/70 uppercase block mb-2">
                     {c.form.messageLabel}
                   </label>
                   <textarea
                     {...register("message", { required: c.form.messageError })}
                     rows={5}
-                    className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus:border-sage transition-colors resize-none"
+                    className="w-full border border-charcoal/10 rounded-lg px-4 py-3 font-inter text-sm text-charcoal bg-cream focus:outline-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-moss focus-visible:ring-offset-2 focus-visible:ring-offset-cream focus:border-moss transition-colors resize-none"
                     placeholder={c.form.messagePlaceholder}
                   />
                   {errors.message && (
-                    <p className="font-inter text-xs text-terracotta mt-1">
+                    <p className="font-inter text-xs text-clay mt-1">
                       {errors.message.message}
                     </p>
                   )}
@@ -177,9 +177,9 @@ export default function Contact() {
                 >
                   {c.form.submitLabel}
                 </button>
-                <p className="font-inter text-xs text-charcoal/40 text-center">
+                <p className="font-inter text-xs text-charcoal/70 text-center">
                   {c.form.privacyNote}{" "}
-                  <a href="/datenschutz" className="underline hover:text-charcoal/60">
+                  <a href="/datenschutz" className="underline hover:text-charcoal/70">
                     Datenschutzerklärung
                   </a>
                 </p>

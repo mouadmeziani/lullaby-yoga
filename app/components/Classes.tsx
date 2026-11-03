@@ -39,16 +39,16 @@ function ClassCard({ cls, index }: { cls: ClassItem; index: number }) {
       <div className="p-6 flex flex-col flex-1">
         <h3 className="font-cormorant text-2xl text-charcoal mb-2">{cls.name}</h3>
         {cls.quote && (
-          <p className="font-cormorant italic text-base text-sage mb-3">
+          <p className="font-cormorant italic text-base text-moss mb-3">
             &bdquo;{cls.quote.text}&ldquo;
             {cls.quote.author ? ` — ${cls.quote.author}` : ""}
           </p>
         )}
-        <p className="font-inter text-sm text-charcoal/60 leading-relaxed flex-1">
+        <p className="font-inter text-sm text-charcoal/70 leading-relaxed flex-1">
           {cls.excerpt}
         </p>
         {cls.note && (
-          <p className="font-inter text-xs text-charcoal/40 leading-relaxed mt-4">
+          <p className="font-inter text-xs text-charcoal/70 leading-relaxed mt-4">
             {cls.note}
           </p>
         )}
@@ -60,7 +60,7 @@ function ClassCard({ cls, index }: { cls: ClassItem; index: number }) {
                 href={cta.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-inter text-sm text-terracotta hover:gap-2 transition-all duration-300"
+                className="inline-flex items-center gap-1 font-inter text-sm text-clay hover:gap-2 transition-all duration-300"
               >
                 {cta.label} →
               </a>
@@ -68,7 +68,7 @@ function ClassCard({ cls, index }: { cls: ClassItem; index: number }) {
               <Link
                 key={cta.label}
                 href={cta.href}
-                className="inline-flex items-center gap-1 font-inter text-sm text-terracotta hover:gap-2 transition-all duration-300"
+                className="inline-flex items-center gap-1 font-inter text-sm text-clay hover:gap-2 transition-all duration-300"
               >
                 {cta.label} →
               </Link>
@@ -85,7 +85,7 @@ export default function Classes() {
   const headInView = useInView(headRef, { once: true });
 
   return (
-    <section id="classes" className="py-24 md:py-32 bg-white">
+    <section id="classes" className="py-24 md:py-32 bg-cream">
       <div className="max-w-7xl mx-auto px-6">
         <motion.div
           ref={headRef}
@@ -94,14 +94,14 @@ export default function Classes() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
+          <p className="font-inter text-xs tracking-[0.3em] text-moss uppercase mb-4">
             {c.eyebrow}
           </p>
           <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal">
             <span className="italic">{c.title}</span>
           </h2>
           {c.intro && (
-            <p className="font-inter text-base text-charcoal/60 mt-4 max-w-xl mx-auto">
+            <p className="font-inter text-base text-charcoal/70 mt-4 max-w-xl mx-auto">
               {c.intro}
             </p>
           )}

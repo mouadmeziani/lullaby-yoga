@@ -10,7 +10,7 @@ export default function Studio() {
   const isInView = useInView(ref, { once: true, margin: "-80px" });
 
   return (
-    <section id="studio" className="bg-cream">
+    <section id="studio" className="bg-white">
       {/* Full-width image with overlay and quote */}
       <div className="relative h-[60vh] md:h-[70vh] overflow-hidden">
         <Image
@@ -21,7 +21,7 @@ export default function Studio() {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-cream/40" />
+        <div className="absolute inset-0 bg-white/40" />
         <div className="absolute inset-0 flex items-center justify-center px-6">
           <motion.blockquote
             initial={{ opacity: 0, y: 30 }}
@@ -34,7 +34,7 @@ export default function Studio() {
               &bdquo;{c.quote.text}&ldquo;
             </p>
             {c.quote.author && (
-              <cite className="not-italic font-inter text-sm text-charcoal/60 mt-4 block">
+              <cite className="not-italic font-inter text-sm text-charcoal/70 mt-4 block">
                 — {c.quote.author}
               </cite>
             )}
@@ -54,7 +54,7 @@ export default function Studio() {
             >
               <span className="text-4xl mb-4 block">{f.icon}</span>
               <h3 className="font-cormorant text-2xl text-charcoal mb-2">{f.title}</h3>
-              <p className="font-inter text-sm text-charcoal/60">{f.description}</p>
+              <p className="font-inter text-sm text-charcoal/70">{f.description}</p>
             </motion.div>
           ))}
         </div>

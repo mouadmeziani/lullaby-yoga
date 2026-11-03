@@ -12,9 +12,9 @@ export default function Home() {
     <main>
       <Hero />
       <About />
+      <MassageTeaser />
       <Classes />
       <Studio />
-      <MassageTeaser />
       <BookingCTA />
       <Gallery />
       <Contact />

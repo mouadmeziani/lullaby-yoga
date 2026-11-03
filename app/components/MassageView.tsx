@@ -32,7 +32,7 @@ function ServiceRow({ service, index }: { service: MassageService; index: number
           {service.name}
         </h2>
         {service.subtitle && (
-          <p className="font-inter text-sm text-sage mb-6">{service.subtitle}</p>
+          <p className="font-inter text-sm text-moss mb-6">{service.subtitle}</p>
         )}
         <div className="font-inter text-charcoal/70 leading-relaxed space-y-4 text-base">
           {service.description.map((p, i) => (
@@ -43,13 +43,13 @@ function ServiceRow({ service, index }: { service: MassageService; index: number
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2">
           {service.prices.map((pr) => (
             <span key={pr.duration} className="font-inter text-sm text-charcoal">
-              <span className="text-charcoal/50">{pr.duration}</span>{" "}
+              <span className="text-charcoal/70">{pr.duration}</span>{" "}
               <span className="font-medium">{pr.price}</span>
             </span>
           ))}
         </div>
         {service.note && (
-          <p className="font-inter text-xs text-charcoal/40 mt-2">{service.note}</p>
+          <p className="font-inter text-xs text-charcoal/70 mt-2">{service.note}</p>
         )}
 
         <div className="mt-8">
@@ -82,7 +82,7 @@ export default function MassageView() {
       {/* Hero */}
       <section className="pt-32 pb-16 px-6">
         <div className="max-w-3xl mx-auto text-center">
-          <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
+          <p className="font-inter text-xs tracking-[0.3em] text-moss uppercase mb-4">
             {c.eyebrow}
           </p>
           <h1 className="font-cormorant text-5xl md:text-6xl text-charcoal mb-8">
@@ -119,10 +119,10 @@ export default function MassageView() {
       {/* Disclaimer + AGB */}
       <section className="px-6 pb-24">
         <div className="max-w-3xl mx-auto border-t border-charcoal/10 pt-10 space-y-4 text-center">
-          <p className="font-inter text-xs text-charcoal/50 leading-relaxed">
+          <p className="font-inter text-xs text-charcoal/70 leading-relaxed">
             {c.disclaimer}
           </p>
-          <p className="font-inter text-xs text-charcoal/50">
+          <p className="font-inter text-xs text-charcoal/70">
             {c.agb.text}{" "}
             <Link href={c.agb.cta.href} className="underline hover:text-charcoal transition-colors">
               {c.agb.cta.label}
@@ -131,7 +131,7 @@ export default function MassageView() {
           <div className="pt-4">
             <Link
               href="/#contact"
-              className="font-inter text-sm text-terracotta hover:text-charcoal transition-colors"
+              className="font-inter text-sm text-clay hover:text-charcoal transition-colors"
             >
               Fragen? Schreib mir →
             </Link>

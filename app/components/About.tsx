@@ -19,7 +19,7 @@ export default function About() {
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.9, ease: "easeOut" }}
           >
-            <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
+            <p className="font-inter text-xs tracking-[0.3em] text-moss uppercase mb-4">
               {c.eyebrow}
             </p>
             <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal leading-snug mb-8">
@@ -27,7 +27,7 @@ export default function About() {
             </h2>
 
             {/* Botanical divider */}
-            <div className="mb-8 text-sage/40 text-2xl">✦ · · ✦</div>
+            <div className="mb-8 text-moss/40 text-2xl">✦ · · ✦</div>
 
             <div className="font-inter text-charcoal/70 leading-relaxed space-y-5 text-base">
               {c.paragraphs.map((p, i) => (

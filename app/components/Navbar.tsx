@@ -55,7 +55,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-sm tracking-wide text-charcoal hover:text-terracotta transition-colors duration-300 font-inter"
+                className="text-sm tracking-wide text-charcoal hover:text-clay transition-colors duration-300 font-inter"
               >
                 {link.label}
               </Link>
@@ -108,7 +108,7 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="font-cormorant text-3xl text-charcoal hover:text-terracotta transition-colors"
+                className="font-cormorant text-3xl text-charcoal hover:text-clay transition-colors"
               >
                 {link.label}
               </Link>

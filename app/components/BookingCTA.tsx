@@ -17,7 +17,7 @@ export default function BookingCTA() {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <p className="font-inter text-xs tracking-[0.3em] text-charcoal/60 uppercase mb-4">
+          <p className="font-inter text-xs tracking-[0.3em] text-charcoal/70 uppercase mb-4">
             {c.eyebrow}
           </p>
           <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal mb-4">
@@ -51,7 +51,7 @@ export default function BookingCTA() {
           </ul>
 
           {c.rating && (
-            <p className="mt-8 font-inter text-xs text-charcoal/50">{c.rating}</p>
+            <p className="mt-8 font-inter text-xs text-charcoal/70">{c.rating}</p>
           )}
         </motion.div>
       </div>

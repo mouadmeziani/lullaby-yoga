@@ -49,16 +49,16 @@ export default function LegalArticle({
       <div className="max-w-2xl mx-auto">
         <Link
           href="/"
-          className="inline-flex items-center gap-2 font-inter text-sm text-charcoal/50 hover:text-charcoal transition-colors mb-12"
+          className="inline-flex items-center gap-2 font-inter text-sm text-charcoal/70 hover:text-charcoal transition-colors mb-12"
         >
           ← Zurück zur Startseite
         </Link>
 
         <h1 className="font-cormorant text-5xl text-charcoal mb-2">{doc.title}</h1>
         {doc.subtitle && (
-          <p className="font-inter text-sm text-charcoal/50 mb-2">{doc.subtitle}</p>
+          <p className="font-inter text-sm text-charcoal/70 mb-2">{doc.subtitle}</p>
         )}
-        <p className="font-inter text-sm text-charcoal/50 mb-12">{doc.updated}</p>
+        <p className="font-inter text-sm text-charcoal/70 mb-12">{doc.updated}</p>
 
         {notice && (
           <p className="font-inter text-sm bg-brand/30 text-charcoal rounded-xl px-5 py-4 mb-10">
