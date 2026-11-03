@@ -79,7 +79,7 @@ export default function Hero() {
         transition={{ duration: 1, delay: 1.5 }}
         className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
       >
-        <span className="font-inter text-xs tracking-widest text-charcoal/40 uppercase">Scroll</span>
+        <span className="font-inter text-xs tracking-widest text-charcoal/70 uppercase">Scroll</span>
         <motion.div
           animate={{ y: [0, 8, 0] }}
           transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}

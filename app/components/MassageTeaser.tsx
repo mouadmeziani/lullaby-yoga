@@ -43,20 +43,20 @@ export default function MassageTeaser() {
             transition={{ duration: 0.9, ease: "easeOut", delay: 0.15 }}
             className="order-1 md:order-2"
           >
-            <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
+            <p className="font-inter text-xs tracking-[0.3em] text-moss uppercase mb-4">
               {c.eyebrow}
             </p>
             <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal leading-snug mb-8">
               <span className="italic">{c.title}</span>
             </h2>
-            <div className="mb-8 text-sage/40 text-2xl">✦ · · ✦</div>
+            <div className="mb-8 text-moss/40 text-2xl">✦ · · ✦</div>
             <p className="font-inter text-charcoal/70 leading-relaxed text-base mb-6">
               {c.intro[0]}
             </p>
-            <ul className="font-inter text-sm text-charcoal/60 space-y-2 mb-10">
+            <ul className="font-inter text-sm text-charcoal/70 space-y-2 mb-10">
               {c.services.map((s) => (
                 <li key={s.id} className="flex items-baseline gap-3">
-                  <span className="text-terracotta" aria-hidden>
+                  <span className="text-clay" aria-hidden>
                     ✦
                   </span>
                   <span>

@@ -43,7 +43,7 @@ export default function Gallery() {
           transition={{ duration: 0.8 }}
           className="text-center mb-16"
         >
-          <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
+          <p className="font-inter text-xs tracking-[0.3em] text-moss uppercase mb-4">
             {c.eyebrow}
           </p>
           <h2 className="font-cormorant text-4xl md:text-5xl text-charcoal">

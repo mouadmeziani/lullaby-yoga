@@ -11,7 +11,7 @@ export default function RentalView() {
       {/* Hero */}
       <section className="pt-32 pb-12 px-6">
         <div className="max-w-3xl mx-auto text-center">
-          <p className="font-inter text-xs tracking-[0.3em] text-sage uppercase mb-4">
+          <p className="font-inter text-xs tracking-[0.3em] text-moss uppercase mb-4">
             {c.eyebrow}
           </p>
           <h1 className="font-cormorant text-5xl md:text-6xl text-charcoal mb-8">
@@ -51,7 +51,7 @@ export default function RentalView() {
             <ul className="font-inter text-base text-charcoal/70 space-y-3 mb-10">
               {c.equipment.map((item) => (
                 <li key={item} className="flex items-baseline gap-3">
-                  <span className="text-terracotta" aria-hidden>
+                  <span className="text-clay" aria-hidden>
                     ✦
                   </span>
                   {item}

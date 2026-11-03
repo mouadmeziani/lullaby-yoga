@@ -1,3 +1,4 @@
+import HydrationFlag from "@/app/components/HydrationFlag";
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
@@ -70,6 +71,7 @@ export default function RootLayout({
   return (
     <html lang="de" className={`${cormorant.variable} ${inter.variable}`}>
       <body className="bg-cream text-charcoal antialiased">
+        <HydrationFlag />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:bg-charcoal focus:text-cream focus:px-4 focus:py-2 focus:rounded-full focus:text-sm"
